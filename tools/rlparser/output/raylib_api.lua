@@ -3123,6 +3123,14 @@ return {
       }
     },
     {
+      name = "ModalMoveResizeCallback",
+      description = "Window: Callback to user code while the window is being dragged or resized",
+      returnType = "void",
+      params = {
+        {type = "", name = ""}
+      }
+    },
+    {
       name = "AudioCallback",
       description = "",
       returnType = "void",
@@ -3447,6 +3455,14 @@ return {
       name = "DisableEventWaiting",
       description = "Disable waiting for events on EndDrawing(), automatic events polling",
       returnType = "void"
+    },
+    {
+      name = "SetModalMoveResizeCallback",
+      description = "Set a callback that is invoked periodically while the window is being dragged or resized, frequency is platform dependant",
+      returnType = "void",
+      params = {
+        {type = "ModalMoveResizeCallback", name = "callback"}
+      }
     },
     {
       name = "ShowCursor",
